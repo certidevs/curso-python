@@ -4,16 +4,16 @@
 
 | Qué quieres | Cómo se escribe |
 |---|---|
-| Importar un módulo entero | `import indicadores` y `indicadores.coste_envio(46.62)` |
+| Importar un módulo entero | `import indicadores` y `indicadores.coste_envio(Decimal("46.62"))` |
 | Importar un nombre concreto | `from indicadores import coste_envio` |
 | Dar un alias local | `import math as m` o `from math import cos as coseno` |
-| Importar desde el mismo paquete | `from .datos import leer_csv` |
+| Importar desde el mismo paquete | `from .datos import leer_ventas` |
 | Importar desde un paquete hermano | `from ..infraestructura.memoria import guardar` |
 | Ver qué fichero se ha cargado | `print(statistics.__file__)` |
-| Ejecutar un módulo de paquete | `uv run python -m tienda.aplicacion` |
-| Ejecutar un paquete entero | `uv run python -m buzon` (busca `__main__.py`) |
+| Ejecutar un módulo instalado | `uv run python -m http.server` |
+| Ejecutar un paquete entero | `uv run python -m tienda` (busca `__main__.py`) |
 | Proteger código de ejecución | `if __name__ == "__main__":` |
-| Definir la interfaz pública | `__all__ = ["es_urgente", "leer_csv", "ordenar"]` en `__init__.py` |
+| Definir la interfaz pública | `__all__ = ["leer_ventas", "ordenar_por_importe"]` en `__init__.py` |
 | Recargar cambios en cuadernos | `%load_ext autoreload` y `%autoreload 2` |
 
 No llames a tus ficheros `csv.py`, `json.py`, `random.py` ni `statistics.py`: tapan los módulos de la biblioteca estándar.

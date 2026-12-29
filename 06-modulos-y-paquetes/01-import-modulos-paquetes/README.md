@@ -1,11 +1,11 @@
 # Importar módulos y paquetes
 
-Reutiliza `indicadores.py` y `aviso.py` desde el cuaderno `modulo.ipynb`, y ejecuta el paquete `tienda` con `python -m`.
+Reutiliza `indicadores.py` y `aviso.py` desde el cuaderno `modulo.ipynb` y mira con `mediana_error.py` qué fichero carga Python cuando importas `statistics`.
 
 ```bash
 uv run python 06-modulos-y-paquetes/01-import-modulos-paquetes/indicadores.py
-PYTHONPATH=06-modulos-y-paquetes/01-import-modulos-paquetes uv run python -m tienda.aplicacion
+uv run python 06-modulos-y-paquetes/01-import-modulos-paquetes/mediana_error.py
 uv run jupyter nbconvert --to notebook --execute --stdout 06-modulos-y-paquetes/01-import-modulos-paquetes/modulo.ipynb > /dev/null
 ```
 
-Si ejecutas `tienda/aplicacion.py` como fichero suelto, falla a propósito con `ModuleNotFoundError`.
+`mediana_error.py` funciona mientras no haya otro `statistics.py` a su lado. Para ver el error de la lección, crea en su carpeta un `statistics.py` con la línea `NOMBRE = "local"`, repite la orden y bórralo después.

@@ -1,16 +1,25 @@
-"""Indicadores de ventas de la tienda."""
+"""Cálculos de las ventas de Brújula."""
+
+from decimal import Decimal
 
 
-def importe_venta(unidades: int, precio: float, descuento: float) -> float:
-    return unidades * precio * (1 - descuento)
+def importe_venta(unidades: int, precio: Decimal, descuento: Decimal) -> Decimal:
+    base = Decimal(unidades) * precio
+    importe = base * (Decimal("1") - descuento)
+    return importe.quantize(Decimal("0.01"))
 
 
-def coste_envio(importe: float, umbral: float = 60.0, tarifa: float = 4.95) -> float:
+def coste_envio(
+    importe: Decimal,
+    umbral: Decimal = Decimal("60"),
+    tarifa: Decimal = Decimal("4.95"),
+) -> Decimal:
     if importe >= umbral:
-        return 0.0
+        return Decimal("0.00")
     return tarifa
 
 
 if __name__ == "__main__":
-    print(importe_venta(2, 25.9, 0.1))
-    print(coste_envio(46.62))
+    importe = importe_venta(2, Decimal("25.90"), Decimal("0.10"))
+    print(importe)
+    print(coste_envio(importe))

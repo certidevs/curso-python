@@ -1,4 +1,7 @@
-from buzon import es_urgente, leer_csv
+from decimal import Decimal
 
-mensajes = leer_csv("datos/mensajes.csv")
-print(sum(es_urgente(mensaje) for mensaje in mensajes), "urgentes de", len(mensajes))
+from tienda.datos import leer_ventas
+
+ventas = leer_ventas()
+total = sum((Decimal(venta["importe"]) for venta in ventas), Decimal("0"))
+print(f"{len(ventas)} líneas; importe total: {total:.2f} €")

@@ -1,14 +1,16 @@
 # Crear módulos y paquetes
 
-Divide la lectura y las reglas del buzón de Brújula en el paquete `buzon/` y enseña el resultado con Rich.
+Reparte un programa de ventas en el paquete `tienda/`: `datos.py` lee el CSV, `reglas.py` ordena y filtra, y `__main__.py` enseña la tabla con Rich. `resumen.py`, `interfaz.py` y `taller.py` lo usan desde fuera.
 
 Desde la raíz del repositorio:
 
 ```bash
-uv run python 06-modulos-y-paquetes/02-crear-modulos-paquetes/saludo.py
-uv run python 06-modulos-y-paquetes/02-crear-modulos-paquetes/turno.py
+PYTHONPATH=06-modulos-y-paquetes/02-crear-modulos-paquetes uv run python -m tienda
 uv run python 06-modulos-y-paquetes/02-crear-modulos-paquetes/resumen.py
-PYTHONPATH=06-modulos-y-paquetes/02-crear-modulos-paquetes uv run python -m buzon
+uv run python 06-modulos-y-paquetes/02-crear-modulos-paquetes/interfaz.py
+uv run python 06-modulos-y-paquetes/02-crear-modulos-paquetes/taller.py
 ```
 
-`saludo.py` muestra a propósito el problema de importar `formulario.py` sin `if __name__ == "__main__"`.
+En PowerShell, la primera orden es `$env:PYTHONPATH="06-modulos-y-paquetes/02-crear-modulos-paquetes"; uv run python -m tienda`.
+
+`tienda/reglas.py` ya trae resuelta la función `por_categoria`, que en la lección escribes tú.

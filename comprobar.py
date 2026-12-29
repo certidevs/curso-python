@@ -30,7 +30,6 @@ ESPERA = 300
 
 SYS = "04-biblioteca-estandar/13-modulo-sys"
 FLUJOS = "05-entrada-y-salida/03-stdin-stdout-stderr"
-IMPORTAR = "06-modulos-y-paquetes/01-import-modulos-paquetes"
 CREAR = "06-modulos-y-paquetes/02-crear-modulos-paquetes"
 DOTENV = "07-entornos-y-dependencias/06-dotenv"
 WEB = "13-web-scraping"
@@ -55,8 +54,7 @@ CON_AJUSTES = {
 }
 # Paquetes que se ejecutan con python -m: carpeta que los contiene, módulo y argumentos
 PAQUETES = [
-    (IMPORTAR, "tienda.aplicacion", []),
-    (CREAR, "buzon", []),
+    (CREAR, "tienda", []),
     (f"{APIS}/09-cli-typer", "buzon", ["hoy", "--limite", "2"]),
 ]
 # Visitan internet, abren un servidor que no termina o tienen avisos puestos a propósito

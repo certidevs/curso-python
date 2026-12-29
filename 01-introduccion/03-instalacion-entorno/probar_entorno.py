@@ -2,7 +2,7 @@
 
 Desde la raíz del repositorio:
 
-    uv run python 01-introduccion/03-instalar-herramientas/probar_entorno.py"""
+    uv run python 01-introduccion/03-instalacion-entorno/probar_entorno.py"""
 
 
 import pandas as pd

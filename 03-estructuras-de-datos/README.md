@@ -8,8 +8,8 @@ la semana de Brújula.
 | Listas: muchos valores, un nombre | [`01-listas`](01-listas/) |
 | Diccionarios: datos con nombre | [`02-diccionarios`](02-diccionarios/) |
 | Tuplas: valores que no cambian | [`03-tuplas`](03-tuplas/) |
-| Conjuntos: valores sin repetir | [`04-conjuntos`](04-conjuntos/) |
-| Comprensiones: filtrar y transformar | [`05-comprensiones`](05-comprensiones/) |
+| Conjuntos: valores sin repetir | [`04-conjuntos-set`](04-conjuntos-set/) |
+| Comprensiones: filtrar y transformar | [`05-comprehensions`](05-comprehensions/) |
 
 Antes de ejecutar nada, desde la carpeta del repositorio:
 

@@ -31,5 +31,5 @@ proyecto: *Select Kernel* y elige el que marca VS Code como recomendado.
 raíz del repositorio:
 
 ```bash
-uv run python 01-introduccion/03-instalar-herramientas/probar_entorno.py
+uv run python 01-introduccion/03-instalacion-entorno/probar_entorno.py
 ```

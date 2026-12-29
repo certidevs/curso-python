@@ -7,10 +7,10 @@ respuesta.
 | Lección | Carpeta |
 |---|---|
 | Introducción a Python | [`01-introduccion`](01-introduccion/) |
-| El trabajo de un analista de datos | [`02-el-trabajo-del-analista`](02-el-trabajo-del-analista/) |
-| Instalar Python, uv y Visual Studio Code | [`03-instalar-herramientas`](03-instalar-herramientas/) |
+| El trabajo de un analista de datos | [`02-analisis-trabajo-analista`](02-analisis-trabajo-analista/) |
+| Instalar Python, uv y Visual Studio Code | [`03-instalacion-entorno`](03-instalacion-entorno/) |
 | Cuadernos de Jupyter paso a paso | [`04-cuadernos-jupyter`](04-cuadernos-jupyter/) |
-| Del CSV a la respuesta | [`05-del-csv-a-la-respuesta`](05-del-csv-a-la-respuesta/) |
+| Del CSV a la respuesta | [`05-analisis-csv-a-respuesta`](05-analisis-csv-a-respuesta/) |
 
 Antes de ejecutar nada, desde la carpeta del repositorio:
 

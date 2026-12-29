@@ -1,0 +1,54 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Datos descargados: se bajan con datos/descargar.py
+/datos/*
+!/datos/descargar.py
+
+# Claves y configuración de cada persona
+.env
+
+# Lo que generan los ejemplos en la raíz del repositorio
+/informe.txt
+/raro.zip
+/raro.tar.gz
+/ventas.csv.gz
+/confidencial.zip
+/brujula/
+/entrada/
+
+# Lo que generan los ejemplos en la carpeta de su lección
+*.png
+*.pkl
+*.log
+*.db
+/01-introduccion/**/*.csv
+/02-sintaxis/**/*.csv
+/03-estructuras-de-datos/**/*.csv
+/04-biblioteca-estandar/**/*.csv
+/05-entrada-y-salida/**/*.csv
+/11-bases-de-datos/**/*.csv
+/13-web-scraping/**/*.csv
+/16-informe-reproducible/**/*.csv
+/04-biblioteca-estandar/**/proyecto/
+/04-biblioteca-estandar/**/copias/
+/04-biblioteca-estandar/**/notas.txt
+/04-biblioteca-estandar/**/muestra_7.txt
+/04-biblioteca-estandar/**/config.json
+/04-biblioteca-estandar/**/pedidos_web.json
+/05-entrada-y-salida/**/copia.txt
+/05-entrada-y-salida/**/resumen.txt
+/13-web-scraping/**/web/
+/16-informe-reproducible/plantillas/informes/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store

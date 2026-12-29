@@ -1,0 +1,55 @@
+# Comprueba cada cambio: estilo, soluciones de las prácticas, scripts y cuadernos de todos los módulos.
+name: comprobar
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    # Los servidores de las lecciones de MySQL y MongoDB
+    services:
+      mysql:
+        image: mysql:lts
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+          MYSQL_DATABASE: brujula
+        ports:
+          - 13307:3306
+        options: >-
+          --health-cmd "mysqladmin ping --host=127.0.0.1 --silent"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 30
+      mongo:
+        image: mongo:8.0
+        ports:
+          - 27017:27017
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Instalar Python y las bibliotecas
+        run: uv sync --locked
+
+      - name: Descargar los datos de Brújula
+        run: uv run python datos/descargar.py
+
+      - name: Revisar el estilo
+        run: |
+          uv run ruff check .
+          uv run ruff format --check comprobar.py datos */practicas */plantillas
+
+      - name: Ejecutar todo el código
+        run: uv run python comprobar.py --servidores

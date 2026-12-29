@@ -1,0 +1,52 @@
+[project]
+name = "mi-app"
+version = "0.1.0"
+description = "Aplicación de ejemplo"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+    { name = "Equipo de desarrollo" },
+]
+keywords = ["productos", "catalogo", "api"]
+dependencies = [
+    "requests>=2",
+    "click>=8",
+]
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]"]
+redis = ["redis"]
+
+[project.urls]
+Homepage = "https://ejemplo.com/mi-app"
+Documentation = "https://mi-app.readthedocs.io"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[project.scripts]
+mi-app = "mi_app.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mi_app"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"

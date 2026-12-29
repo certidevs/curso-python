@@ -1,27 +1,34 @@
 [project]
 name = "curso-python"
-version = "1.0.0"
+version = "2.0.0"
 description = "Código, datos y prácticas del curso completo de Python de CertiDevs"
-requires-python = ">=3.12"
+requires-python = ">=3.15"
 dependencies = [
     "beautifulsoup4>=4.13",
+    "httpx2>=2.0",
     "ipykernel>=6.29",
     "lxml>=5.3",
     "matplotlib>=3.9",
     "mysql-connector-python>=9.1",
     "pandas>=2.2",
     "pydantic[email]>=2.10",
+    "pydantic-settings>=2.6",
     "pymongo>=4.10",
     "python-dotenv[cli]>=1.0",
     "requests>=2.32",
     "rich>=13.9",
     "selenium>=4.27",
+    "tenacity>=9.0",
+    "typer>=0.15",
 ]
 
 [dependency-groups]
 comprobacion = [
     "mypy>=1.13",
     "nbconvert>=7.16",
+    "pytest>=9.0",
+    "pytest-asyncio>=1.0",
+    "pytest-cov>=6.0",
     "ruff>=0.8",
     "ty>=0.0.1",
 ]
@@ -31,10 +38,20 @@ comprobacion = [
 package = false
 default-groups = ["comprobacion"]
 
+[tool.pytest]
+# Las carpetas con sus propias pruebas traen su configuración
+asyncio_default_fixture_loop_scope = "function"
+
 [tool.ruff]
 line-length = 120
-# Este ejemplo tiene avisos puestos a propósito: la lección enseña a corregirlos.
-extend-exclude = ["07-entornos-y-dependencias/07-ruff/demo"]
+target-version = "py315"
+# Estos ejemplos tienen avisos puestos a propósito: su lección enseña a corregirlos.
+extend-exclude = [
+    "07-entornos-y-dependencias/07-ruff/demo",
+    "17-herramientas-profesionales/01-vscode-extensiones",
+    "17-herramientas-profesionales/02-uv-herramientas-versiones",
+    "17-herramientas-profesionales/04-comprobaciones-commit",
+]
 
 [tool.ruff.lint]
 # Errores de sintaxis, nombres que no existen e importaciones sin usar

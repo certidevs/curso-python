@@ -1,0 +1,36 @@
+[project]
+name = "brujula-informe"
+version = "0.1.0"
+description = "Proyecto de prácticas de Brújula"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.8",
+    "ty>=0.0.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/brujula_informe"]
+
+[tool.ruff]
+extend-exclude = ["diagnosticos"]
+# Los hooks pasan los ficheros uno a uno: sin esta línea, Ruff se salta la exclusión
+force-exclude = true
+target-version = "py314"
+
+[tool.ty.src]
+exclude = ["diagnosticos"]
+
+[tool.pytest]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]

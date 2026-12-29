@@ -23,6 +23,8 @@ __pycache__/
 /confidencial.zip
 /brujula/
 /entrada/
+/buzon.jsonl
+/tasas_gbp.json
 
 # Lo que generan los ejemplos en la carpeta de su lección
 *.png
@@ -36,6 +38,7 @@ __pycache__/
 /05-entrada-y-salida/**/*.csv
 /11-bases-de-datos/**/*.csv
 /13-web-scraping/**/*.csv
+/14-python-moderno/**/*.csv
 /16-informe-reproducible/**/*.csv
 /04-biblioteca-estandar/**/proyecto/
 /04-biblioteca-estandar/**/copias/
@@ -46,9 +49,12 @@ __pycache__/
 /05-entrada-y-salida/**/copia.txt
 /05-entrada-y-salida/**/resumen.txt
 /13-web-scraping/**/web/
+/15-apis/**/tasas_gbp.json
+.coverage
 /16-informe-reproducible/plantillas/informes/
 
-# Editores y sistema
+# Editores y sistema. La lección de VS Code sí comparte sus ajustes
 .vscode/
+!/17-herramientas-profesionales/01-vscode-extensiones/.vscode/
 .idea/
 .DS_Store

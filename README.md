@@ -25,7 +25,7 @@ Necesitas [uv](https://docs.astral.sh/uv/getting-started/installation/), que ins
 
 ## Qué hay dentro
 
-Son 67 lecciones en once módulos, numerados como en el curso.
+Son 100 lecciones en 16 módulos, numerados como en el curso.
 
 | Módulo | Lecciones | Qué cubre | Para practicar | Para consultar |
 |---|---|---|---|---|
@@ -36,14 +36,19 @@ Son 67 lecciones en once módulos, numerados como en el curso.
 | [5. Entrada y salida](05-entrada-y-salida/) | 5 | `with`, ficheros, tuberías, temporales y archivos comprimidos | [Dos prácticas](05-entrada-y-salida/practicas/) | [Chuleta](05-entrada-y-salida/chuleta.md) |
 | [6. Módulos y paquetes](06-modulos-y-paquetes/) | 4 | Repartir el código en ficheros, programas de terminal con `argparse` y depuración | [Dos prácticas](06-modulos-y-paquetes/practicas/) | [Chuleta](06-modulos-y-paquetes/chuleta.md) |
 | [7. Entornos y dependencias](07-entornos-y-dependencias/) | 7 | `uv`, `pyproject.toml`, `venv`, `pip`, `.env` y Ruff | [Dos prácticas](07-entornos-y-dependencias/practicas/) | [Chuleta](07-entornos-y-dependencias/chuleta.md) |
-| [10. Tipos](10-tipos/) | 4 | *Type hints*, `Protocol`, Pydantic y esquemas JSON | [Dos prácticas](10-tipos/practicas/) | [Chuleta](10-tipos/chuleta.md) |
+| [9. Programación funcional](09-programacion-funcional/) | 9 | Funciones puras, `lambda`, `map`, `filter`, generadores, decoradores y composición | [Dos prácticas](09-programacion-funcional/practicas/) | [Chuleta](09-programacion-funcional/chuleta.md) |
+| [10. Tipos](10-tipos/) | 5 | *Type hints*, dataclasses, `Protocol`, Pydantic y esquemas JSON | [Dos prácticas](10-tipos/practicas/) | [Chuleta](10-tipos/chuleta.md) |
 | [11. Bases de datos](11-bases-de-datos/) | 5 | SQLite, MySQL y MongoDB desde Python | [Dos prácticas](11-bases-de-datos/practicas/) | [Chuleta](11-bases-de-datos/chuleta.md) |
+| [12. Testing](12-testing/) | 2 | Pruebas con `pytest` y con `unittest` | [Dos prácticas](12-testing/practicas/) | [Chuleta](12-testing/chuleta.md) |
 | [13. Web scraping](13-web-scraping/) | 7 | Beautiful Soup, selectores, paginación, sesiones, Selenium y limpieza con pandas | [Dos prácticas](13-web-scraping/practicas/) | [Chuleta](13-web-scraping/chuleta.md) |
+| [14. Python moderno](14-python-moderno/) | 6 | El operador `:=`, `match`, `asyncio`, procesos y las novedades de Python 3.14 y 3.15 | [Dos prácticas](14-python-moderno/practicas/) | [Chuleta](14-python-moderno/chuleta.md) |
+| [15. APIs externas](15-apis/) | 10 | Peticiones, reintentos, consultas a la vez, ajustes, pruebas sin red, registro y órdenes de terminal | [Dos prácticas](15-apis/practicas/) | [Chuleta](15-apis/chuleta.md) |
 | [16. Informe reproducible](16-informe-reproducible/) | 3 | NumPy y pandas, Git en VS Code y cómo comprobar el código que escribe una IA | [Dos prácticas](16-informe-reproducible/practicas/) | [Chuleta](16-informe-reproducible/chuleta.md) |
+| [17. Herramientas profesionales](17-herramientas-profesionales/) | 5 | VS Code, `uv`, los tipos con `ty`, comprobaciones antes de cada commit y GitHub Actions | [Dos prácticas](17-herramientas-profesionales/practicas/) | [Chuleta](17-herramientas-profesionales/chuleta.md) |
 
-Los módulos 8, 9, 12, 14, 15 y 17 (objetos, programación funcional, testing, Python moderno, APIs y herramientas profesionales) y la lección de dataclasses se añaden aquí cuando se publica su versión renovada en el curso.
+El módulo 8, el de diseño con objetos, se añade aquí en cuanto esté listo.
 
-Tres módulos traen también código para reutilizar en tus proyectos: [un almacén SQLite](11-bases-de-datos/plantillas/), [un cliente para leer páginas web](13-web-scraping/plantillas/) y [un informe semanal](16-informe-reproducible/plantillas/).
+Cuatro módulos traen también código para reutilizar en tus proyectos: [un almacén SQLite](11-bases-de-datos/plantillas/), [un cliente para leer páginas web](13-web-scraping/plantillas/), [un cliente de API con reintentos](15-apis/plantillas/) y [un informe semanal](16-informe-reproducible/plantillas/).
 
 ## Cómo se ejecuta
 
@@ -55,10 +60,11 @@ uv run python 02-sintaxis/01-tipos-de-datos/tipos_de_datos.py
 
 El `README.md` de cada lección trae la orden exacta. Conviene saber esto antes de empezar:
 
-- **Los errores a propósito.** Varias lecciones enseñan a leer un mensaje de error. Aquí el programa captura el error, escribe su tipo y su motivo, y sigue hasta el final.
+- **Los errores a propósito.** Varias lecciones enseñan a leer un mensaje de error. Casi todos los programas capturan el error, escriben su tipo y su motivo, y siguen hasta el final. Los que se detienen lo dicen en el `README.md` de su lección.
 - **Los ficheros que se generan.** Algunos ejemplos guardan una gráfica, un CSV o un ZIP. Se quedan en tu ordenador: `.gitignore` los deja fuera del repositorio.
 - **Las bases de datos.** SQLite funciona sin instalar nada. Para MySQL y MongoDB, el `README.md` de cada lección trae la orden de Docker que arranca un servidor de prueba.
-- **Las webs de internet.** Las tres últimas lecciones de web scraping visitan páginas de prueba públicas, que pueden cambiar o no responder, y una de ellas abre Google Chrome. El resto funciona sin conexión una vez bajados los datos. Ningún ejemplo necesita claves ni gasta dinero.
+- **La tienda local.** Cuatro lecciones de APIs preguntan a un servidor de prueba que se abre en tu ordenador. El `README.md` del módulo explica cómo.
+- **Las webs de internet.** Las tres últimas lecciones de web scraping y las dos primeras de APIs visitan páginas y servicios públicos, que pueden cambiar o no responder. Una de ellas abre Google Chrome. El resto funciona sin conexión una vez bajados los datos. Ningún ejemplo necesita claves de verdad ni gasta dinero.
 - **Windows.** Las órdenes valen también en PowerShell, con un cambio: donde veas `/dev/null`, escribe `$null`.
 
 ## Las prácticas
@@ -72,7 +78,7 @@ uv run python comprobar.py          # todos los módulos
 uv run python comprobar.py 02 05    # solo esos dos
 ```
 
-Ejecuta los scripts, los cuadernos y las soluciones, y te dice cuáles fallan. Es la misma comprobación que se ejecuta en GitHub con cada cambio, donde también se prueban MySQL y MongoDB.
+Ejecuta los scripts, los cuadernos, las pruebas y las soluciones, y te dice cuáles fallan. Es la misma comprobación que se ejecuta en GitHub con cada cambio, donde también se prueban MySQL y MongoDB.
 
 ## Los datos: Brújula
 
@@ -90,6 +96,8 @@ Brújula es una tienda de material de montaña inventada. Sus datos van de enero
 | `exportacion_pedidos.csv` | Una exportación sin limpiar, con sus errores |
 | `mensajes.csv` | Mensajes que recibe atención al cliente |
 | `formulario.jsonl` | Respuestas del formulario de contacto, una por línea |
+| `pedidos_2025.csv` | Los pedidos de 2025 con el nombre y la ciudad del cliente, para la tienda local de las lecciones de APIs |
+| `registro_2025.jsonl` | Las llamadas del buzón a un modelo de IA: tarea, tiempo y tokens |
 
 ## Licencia
 

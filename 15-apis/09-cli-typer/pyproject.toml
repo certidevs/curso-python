@@ -1,0 +1,26 @@
+[project]
+name = "buzon-cli"
+version = "0.1.0"
+description = "Órdenes del buzón de Brújula"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic[email]",
+    "rich",
+    "typer",
+]
+
+[project.scripts]
+buzon = "buzon.ordenes:app"
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "buzon"
+module-root = ""
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

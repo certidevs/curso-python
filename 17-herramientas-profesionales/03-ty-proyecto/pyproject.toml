@@ -1,0 +1,40 @@
+[project]
+name = "informe-tienda"
+version = "0.1.0"
+description = "Proyecto de prácticas de Brújula"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.8",
+    "ty>=0.0.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/informe_tienda"]
+
+[tool.ruff]
+extend-exclude = ["diagnosticos"]
+target-version = "py314"
+
+[tool.ty.src]
+exclude = ["diagnosticos"]
+
+[tool.pytest]
+testpaths = ["tests"]
+
+[tool.ty.rules]
+not-subscriptable = "warn"
+
+[tool.ty.terminal]
+error-on-warning = false
+
+[tool.ruff.lint]
+select = ["E9", "F"]

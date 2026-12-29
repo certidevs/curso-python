@@ -5,8 +5,8 @@ Uso, desde la carpeta del repositorio:
     uv run python datos/descargar.py
 
 Baja dos paquetes: el de la tienda, con ventas, pedidos y clientes, y el del
-buzón de mensajes, que usan las lecciones de paquetes y de tipos. Si ya están
-descargados, no vuelve a bajar nada.
+buzón de mensajes, que usan las lecciones de paquetes, de tipos y de APIs. Si ya
+están descargados, no vuelve a bajar nada.
 """
 
 import shutil
@@ -38,9 +38,16 @@ PAQUETES = [
     (
         "asistente.zip",
         f"{BASE}/1866af1a10f4225e/asistente.zip",
-        ["asistente/datos/mensajes.csv", "asistente/datos/formulario.jsonl"],
+        [
+            "asistente/datos/mensajes.csv",
+            "asistente/datos/formulario.jsonl",
+            "asistente/datos/pedidos.csv",
+            "asistente/datos/registro_2025.jsonl",
+        ],
     ),
 ]
+# Los dos paquetes traen un pedidos.csv distinto: el del buzón se guarda con otro nombre
+RENOMBRAR = {"asistente/datos/pedidos.csv": "pedidos_2025.csv"}
 
 
 def descargar(nombre: str, direccion: str) -> Path:
@@ -64,7 +71,7 @@ def sacar(paquete: Path, ficheros: list[str]) -> None:
         if faltan:
             sys.exit(f"{paquete.name} no trae {', '.join(faltan)}. Borra ese fichero y vuelve a descargarlo.")
         for nombre in ficheros:
-            destino = AQUI / Path(nombre).name
+            destino = AQUI / RENOMBRAR.get(nombre, Path(nombre).name)
             with archivo.open(nombre) as origen, destino.open("wb") as fichero:
                 shutil.copyfileobj(origen, fichero)
             print(f"  datos/{destino.name}")

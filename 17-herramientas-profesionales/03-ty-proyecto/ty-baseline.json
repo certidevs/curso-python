@@ -1,0 +1,19 @@
+{
+  "version": 0,
+  "files": {
+    "src/informe_tienda/informe.py": [
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 17,
+        "endColumn": 44,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 10,
+        "endColumn": 54,
+        "lineCount": 1
+      }
+    ]
+  }
+}

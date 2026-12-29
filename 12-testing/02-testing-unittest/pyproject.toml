@@ -1,0 +1,4 @@
+[tool.pytest]
+pythonpath = ["."]
+# Sin esta línea avisa pytest-asyncio, el complemento que se usa en el módulo de APIs
+asyncio_default_fixture_loop_scope = "function"

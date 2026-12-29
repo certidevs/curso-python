@@ -1,0 +1,26 @@
+[project]
+name = "uv-herramientas-versiones"
+version = "0.1.0"
+description = "Proyecto de prácticas de Brújula"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.8",
+    "ty>=0.0.1",
+]
+
+[tool.ruff]
+extend-exclude = ["diagnosticos"]
+target-version = "py314"
+
+[tool.ty.src]
+exclude = ["diagnosticos"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]

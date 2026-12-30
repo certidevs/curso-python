@@ -25,7 +25,7 @@ Necesitas [uv](https://docs.astral.sh/uv/getting-started/installation/), que ins
 
 ## Qué hay dentro
 
-Son 100 lecciones en 16 módulos, numerados como en el curso.
+Son 107 lecciones en 17 módulos, numerados como en el curso.
 
 | Módulo | Lecciones | Qué cubre | Para practicar | Para consultar |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Son 100 lecciones en 16 módulos, numerados como en el curso.
 | [5. Entrada y salida](05-entrada-y-salida/) | 5 | `with`, ficheros, tuberías, temporales y archivos comprimidos | [Dos prácticas](05-entrada-y-salida/practicas/) | [Chuleta](05-entrada-y-salida/chuleta.md) |
 | [6. Módulos y paquetes](06-modulos-y-paquetes/) | 4 | Repartir el código en ficheros, programas de terminal con `argparse` y depuración | [Dos prácticas](06-modulos-y-paquetes/practicas/) | [Chuleta](06-modulos-y-paquetes/chuleta.md) |
 | [7. Entornos y dependencias](07-entornos-y-dependencias/) | 7 | `uv`, `pyproject.toml`, `venv`, `pip`, `.env` y Ruff | [Dos prácticas](07-entornos-y-dependencias/practicas/) | [Chuleta](07-entornos-y-dependencias/chuleta.md) |
+| [8. Objetos](08-objetos/) | 7 | Clases, propiedades, métodos especiales, herencia, clases abstractas, composición y mixins | [Dos prácticas](08-objetos/practicas/) | [Chuleta](08-objetos/chuleta.md) |
 | [9. Programación funcional](09-programacion-funcional/) | 9 | Funciones puras, `lambda`, `map`, `filter`, generadores, decoradores y composición | [Dos prácticas](09-programacion-funcional/practicas/) | [Chuleta](09-programacion-funcional/chuleta.md) |
 | [10. Tipos](10-tipos/) | 5 | *Type hints*, dataclasses, `Protocol`, Pydantic y esquemas JSON | [Dos prácticas](10-tipos/practicas/) | [Chuleta](10-tipos/chuleta.md) |
 | [11. Bases de datos](11-bases-de-datos/) | 5 | SQLite, MySQL y MongoDB desde Python | [Dos prácticas](11-bases-de-datos/practicas/) | [Chuleta](11-bases-de-datos/chuleta.md) |
@@ -45,8 +46,6 @@ Son 100 lecciones en 16 módulos, numerados como en el curso.
 | [15. APIs externas](15-apis/) | 10 | Peticiones, reintentos, consultas a la vez, ajustes, pruebas sin red, registro y órdenes de terminal | [Dos prácticas](15-apis/practicas/) | [Chuleta](15-apis/chuleta.md) |
 | [16. Informe reproducible](16-informe-reproducible/) | 3 | NumPy y pandas, Git en VS Code y cómo comprobar el código que escribe una IA | [Dos prácticas](16-informe-reproducible/practicas/) | [Chuleta](16-informe-reproducible/chuleta.md) |
 | [17. Herramientas profesionales](17-herramientas-profesionales/) | 5 | VS Code, `uv`, los tipos con `ty`, comprobaciones antes de cada commit y GitHub Actions | [Dos prácticas](17-herramientas-profesionales/practicas/) | [Chuleta](17-herramientas-profesionales/chuleta.md) |
-
-El módulo 8, el de diseño con objetos, se añade aquí en cuanto esté listo.
 
 Cuatro módulos traen también código para reutilizar en tus proyectos: [un almacén SQLite](11-bases-de-datos/plantillas/), [un cliente para leer páginas web](13-web-scraping/plantillas/), [un cliente de API con reintentos](15-apis/plantillas/) y [un informe semanal](16-informe-reproducible/plantillas/).
 
